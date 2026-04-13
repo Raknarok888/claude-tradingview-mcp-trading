@@ -1,0 +1,17 @@
+{
+    "version": "0.0.1",
+    "configurations": [
+          {
+                  "name": "Trading Bot",
+                  "runtimeExecutable": "node",
+                  "runtimeArgs": ["bot.js"],
+                  "port": 3000
+          },
+          {
+                  "name": "Backtest",
+                  "runtimeExecutable": "node",
+                  "runtimeArgs": ["backtest.js"],
+                  "port": 3001
+          }
+    ]
+}
